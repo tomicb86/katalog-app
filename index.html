@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Katalog</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- List view -->
+        <section id="list-view" class="view">
+            <div class="hero">
+                <img class="hero-image" src="hero.png" alt="">
+            </div>
+
+            <header class="app-header">
+                <h1>Katalog Artikala</h1>
+                <div class="search-wrapper">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Search products..."
+                        autocomplete="off"
+                    >
+                </div>
+                <nav class="categories" id="categories" aria-label="Categories"></nav>
+            </header>
+
+            <main class="product-list" id="product-list"></main>
+
+            <p class="empty-state" id="empty-state" hidden>No products found.</p>
+        </section>
+
+        <!-- Detail view -->
+        <section id="detail-view" class="view" hidden>
+            <header class="detail-header">
+                <button class="back-btn" id="back-btn" aria-label="Back">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                </button>
+            </header>
+            <div class="detail-body" id="detail-body"></div>
+        </section>
+    </div>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
